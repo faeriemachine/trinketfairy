@@ -152,12 +152,6 @@ main {
 #text {
   text-align: center;
   float: left;
-  animation: tilt 1s infinite alternate;
-}
-
-@keyframes tilt {
-  from { transform: rotate(2.5deg); }
-  to { transform: rotate(-2.5deg); }
 }
 
 @keyframes fadeInLeft {
