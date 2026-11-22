@@ -23,6 +23,11 @@ h1{
     margin: 25px auto auto;
 }
 
+.title{
+  font-size: 1.78em;
+  margin: 0;
+}
+
 .divide{
   border: 2px solid var(--border);
   margin-left: 35rem;
