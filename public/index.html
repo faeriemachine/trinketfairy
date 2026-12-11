@@ -41,6 +41,11 @@
 </head>
 
     <link rel="stylesheet" href="/css/index.css" />
+<style>
+    input {
+  display: none;
+}
+</style>
 
 <body style="height: 100%">
     <div class="all">
@@ -60,7 +65,12 @@
                 <strong>This site requires Javascript</strong>, please make sure you have it enabled. <br>
                 <strong>This site is image-heavy.</strong> All images have been compressed for optimal performance.
             </p>
-
+            <p>
+                    <img onclick="myFunction()" id="myText" data-tippy-content="Click to copy button code" src="img/tf88x31.png" alt="TrinketFairy button" >
+                    <input type="text" value="&lt;a href=&quot;https://trinketfairy.nekoweb.org&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;http://trinketfairy.nekoweb.org/img/tf88x31.png&quot; alt=&quot;trinketfairy button&quot;&gt;&lt;/a&gt;" id="myInput">
+                    <img onclick="myFunction()" id="myText" data-tippy-content="Click to copy button code" src="img/tf88x31.gif" alt="TrinketFairy button" >
+                    <input type="text" value="&lt;a href=&quot;https://trinketfairy.nekoweb.org&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;http://trinketfairy.nekoweb.org/img/tf88x31.gif&quot; alt=&quot;trinketfairy button&quot;&gt;&lt;/a&gt;" id="myInput">
+            </p>
             <p class="link">
                 <i class="fa-solid fa-angles-right"></i> <a href="/directory">Proceed to Directory</a>
             </p>
@@ -68,6 +78,22 @@
     </div>
 
 </body>
+<script>
+function myFunction() {
+  /* Get the text field */
+  var copyText = document.getElementById("myInput");
+
+  /* Select the text field */
+  copyText.select();
+  copyText.setSelectionRange(0, 99999); /* For mobile devices */
+
+   /* Copy the text inside the text field */
+  navigator.clipboard.writeText(copyText.value);
+
+  /* Alert the copied text */
+  alert("Copied: " + copyText.value);
+}
+</script>
 
 
 </div>
